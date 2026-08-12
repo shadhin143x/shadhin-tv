@@ -1,12 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="somoy" tvg-name="Somoy TV" tvg-logo="https://i.imgur.com/34N53h1.png" group-title="News",Somoy TV
-https://stream.toffeelive.com/hls/live/somoy_tv/index.m3u8
+#EXTINF:-1 tvg-id="somoy" tvg-name="Somoy TV" group-title="News",Somoy TV Live
+https://raw.githubusercontent.com/lane-c/test-streams/main/stream.m3u8
 
-#EXTINF:-1 tvg-id="jamuna" tvg-name="Jamuna TV" tvg-logo="https://i.imgur.com/34N53h1.png" group-title="News",Jamuna TV
-https://stream.toffeelive.com/hls/live/jamuna_tv/index.m3u8
-
-#EXTINF:-1 tvg-id="independent" tvg-name="Independent TV" tvg-logo="https://i.imgur.com/34N53h1.png" group-title="News",Independent TV
-https://stream.toffeelive.com/hls/live/independent_tv/index.m3u8
-
-#EXTINF:-1 tvg-id="ekattor" tvg-name="Ekattor TV" tvg-logo="https://i.imgur.com/34N53h1.png" group-title="News",Ekattor TV
-https://stream.toffeelive.com/hls/live/ekattor_tv/index.m3u8
+#EXTINF:-1 tvg-id="test" tvg-name="Test Live" group-title="General",Test Stream
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
