@@ -2,5 +2,5 @@
 #EXTINF:-1 tvg-id="somoy" tvg-name="Somoy TV" group-title="News",Somoy TV Live
 https://raw.githubusercontent.com/lane-c/test-streams/main/stream.m3u8
 
-#EXTINF:-1 tvg-id="test" tvg-name="Test Live" group-title="General",Test Stream
-https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="jamuna" tvg-name="Jamuna TV" group-title="News",Jamuna TV Live
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
