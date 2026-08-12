@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shadhin TV Server</title>
-    <link href="https://vjs.zencdn.net/7.20.3/video-js.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
     <style>
         body {
             background-color: #0f172a;
@@ -14,25 +14,21 @@
             margin: 0;
             padding: 20px;
         }
-        h1 {
-            color: #38bdf8;
-            margin-bottom: 5px;
-        }
-        p {
-            color: #94a3b8;
-            margin-top: 0;
-        }
+        h1 { color: #38bdf8; margin-bottom: 5px; }
+        p { color: #94a3b8; margin-top: 0; }
         .player-container {
             max-width: 800px;
             margin: 20px auto;
             border-radius: 12px;
             overflow: hidden;
             box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            background: #000;
         }
-        .video-js {
+        video {
             width: 100%;
             height: auto;
             aspect-ratio: 16/9;
+            display: block;
         }
     </style>
 </head>
@@ -42,11 +38,20 @@
     <p>Live Bangladeshi TV Streaming</p>
 
     <div class="player-container">
-        <video id="shadhin-player" class="video-js vjs-default-skin vjs-big-play-centered" controls autoplay preload="auto">
-            <source src="https://raw.githubusercontent.com/lane-c/test-streams/main/stream.m3u8" type="application/x-mpegURL">
-        </video>
+        <video id="video" controls poster="https://i.imgur.com/34N53h1.png"></video>
     </div>
 
-    <script src="https://vjs.zencdn.net/7.20.3/video.min.js"></script>
+    <script>
+        var video = document.getElementById('video');
+        var videoSrc = 'https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8';
+
+        if (Hls.isSupported()) {
+            var hls = new Hls();
+            hls.loadSource(videoSrc);
+            hls.attachMedia(video);
+        } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+            video.src = videoSrc;
+        }
+    </script>
 </body>
 </html>
