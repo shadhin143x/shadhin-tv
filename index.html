@@ -2,15 +2,51 @@
 <html lang="bn">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shadhin TV Server</title>
     <link href="https://vjs.zencdn.net/7.20.3/video-js.css" rel="stylesheet" />
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 5px;
+        }
+        p {
+            color: #94a3b8;
+            margin-top: 0;
+        }
+        .player-container {
+            max-width: 800px;
+            margin: 20px auto;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+        .video-js {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 16/9;
+        }
+    </style>
 </head>
-<body style="background:#0f172a; color:#fff; text-align:center; font-family:sans-serif; margin-top:30px;">
+<body>
+
     <h1>Welcome to Shadhin TV</h1>
-    <p>Live TV Streaming</p>
-    <video id="my-video" class="video-js vjs-default-skin" controls autoplay width="720" height="405" style="margin:20px auto;">
-        <source src="https://stream.toffeelive.com/hls/live/somoy_tv/index.m3u8" type="application/x-mpegURL">
-    </video>
+    <p>Live Bangladeshi TV Streaming</p>
+
+    <div class="player-container">
+        <video id="shadhin-player" class="video-js vjs-default-skin vjs-big-play-centered" controls autoplay preload="auto">
+            <source src="https://raw.githubusercontent.com/lane-c/test-streams/main/stream.m3u8" type="application/x-mpegURL">
+        </video>
+    </div>
+
     <script src="https://vjs.zencdn.net/7.20.3/video.min.js"></script>
 </body>
 </html>
