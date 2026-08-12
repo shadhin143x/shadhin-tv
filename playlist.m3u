@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/SomoyNewsTV.bd.png" group-title="Bangla News", Somoy TV
+https://stream.toffeelive.com/hls/live/somoy_tv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/JamunaTV.bd.png" group-title="Bangla News", Jamuna TV
+https://stream.toffeelive.com/hls/live/jamuna_tv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/IndependentTV.bd.png" group-title="Bangla News", Independent TV
+https://stream.toffeelive.com/hls/live/independent_tv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/NTV.bd.png" group-title="Bangla Entertainment", NTV
+https://stream.toffeelive.com/hls/live/ntv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/iptv-org/iptv/master/logos/TSports.bd.png" group-title="Sports", T Sports
+https://stream.toffeelive.com/hls/live/tsports/index.m3u8
